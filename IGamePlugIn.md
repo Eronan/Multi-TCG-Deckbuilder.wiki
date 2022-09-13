@@ -1,7 +1,5 @@
 # Definition
-Type: Interface
-Namespace: IGamePlugInBase
-Assembly: IGamePlugInBase.dll
+Type: Interface<br/>Namespace: IGamePlugInBase<br/>Assembly: IGamePlugInBase.dll
 
 # Properties
 These are used by Applications to grab details and information from your inherited Class.
