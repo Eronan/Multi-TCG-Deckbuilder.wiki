@@ -73,7 +73,7 @@ Make sure you have performed the steps in "Setting up the Base Project" before p
 ![image](https://user-images.githubusercontent.com/16588572/189788210-17489a65-cdbe-40a0-ae6b-0b47839444c0.png)
 10. From here you will have to define each Property of the Plug-In yourself. Find more information in [[IGamePlugIn]].
 
-## Setting up your Plug-In with a Git Repository
+## Setting up your Plug-In with a Local Git Repository
 This is an optional step, but useful for undoing your code changes in case you do something damaging. it also allows you to share your code to remote repositories like GitHub and GitLab which allow you to edit your code between multiple Computers. You must have completed "Creating a Plug-In" to perform these steps.
 1. Open the Folder that was Created by Visual Studio for your Project.
 
@@ -81,4 +81,4 @@ This is an optional step, but useful for undoing your code changes in case you d
 
 2. Open up Command Prompt or Git Bash from the Folder. Run the Command `git init`.
 
-3. You are done.
+3. To read how to turn your Local Repository with an Upstream Repository. `git push`, or you may open the Folder with GitHub Desktop.
