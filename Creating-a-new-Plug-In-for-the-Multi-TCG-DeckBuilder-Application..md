@@ -7,6 +7,7 @@ Welcome to the Multi-TCG-Deckbuilder wiki!
 
 # Getting Started
 1. Open Visual Studio and Create a New Blank Solution.
+
 ![image](https://user-images.githubusercontent.com/16588572/189785927-d989457f-ac24-4d3c-be7d-3c3773a2a848.png)
 ![image](https://user-images.githubusercontent.com/16588572/189785956-ec79dc1c-ca1b-42a6-8ee6-6a41759b7bad.png)
 2. Name your Solution, because this Project can be used for various Plug-Ins it is recommended to choose something generic but descriptive "Multi-TCG Deckbuilder Projects".
