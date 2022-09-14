@@ -1,3 +1,5 @@
+**IGamePlugIn** combines all the Data for a Game Plug-In.
+
 # Definition
 Type: Interface<br/>Namespace: IGamePlugInBase<br/>Assembly: IGamePlugInBase.dll
 
