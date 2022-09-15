@@ -29,17 +29,22 @@
 
 ### Definition
 Returns a Boolean value indicating whether a card can be added to the existing Deck Instance based on the cards that belong to the Deck Instance.
-`public IGamePluginBase.IDeck ValidateAdd(DeckBuilderCard card, IEnumerable<DeckBuildercard> deck`
+```C#
+public IGamePluginBase.IDeck ValidateAdd(DeckBuilderCard card, IEnumerable<DeckBuildercard> deck
+```
 
 ### Parameters
 `card` [[DeckBuilderCard]]
+
 The card that is being confirmed as to whether it can be added to the current Deck.
 
 `deck` IEnumerable<[[DeckBuilderCard]]>
+
 A list of cards in the Deck Instance retrieved from the Deck Builder Application.
 
 ### Returns
-Boolean
+`Boolean`
+
 Returns TRUE if the card can be added to the Deck.
 
 ### General Standards
@@ -49,15 +54,18 @@ The Method should only determine information based on the Deck itself, it should
 
 ### Definition
 Provides a list of Error Messages with the existing Decklist for this Deck Instance.
-
-`public IGamePluginBase.IDeck ValidateDeck(IEnumerable<DeckBuildercard> deck`
+```C#
+public IGamePluginBase.IDeck ValidateDeck(IEnumerable<DeckBuildercard> deck
+```
 
 ### Parameters
 `deck` IEnumerable<[[DeckBuilderCard]]>
+
 A list of cards in the Deck Instance retrieved from the Deck Builder Application.
 
 ### Returns
 String[]
+
 An array of Error Messages detailing the errors existing in the current Deck.
 
 ### General Standards
