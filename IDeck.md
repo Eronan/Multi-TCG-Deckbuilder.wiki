@@ -29,7 +29,7 @@
 <tr>
 <th>Function Name</th>
 <th>Parameters</th>
-<th>Return</th>
+<th>Returns</th>
 <th>Description</th>
 </tr>
 </table>
