@@ -1,4 +1,4 @@
-**IGamePlugIn** combines all the Data for a Game Plug-In.
+**[IGamePlugIn](https://github.com/Eronan/Multi-TCG-Deckbuilder/blob/master/IGamePlugInBase/IGamePlugIn.cs)** combines all the Data for a Game Plug-In.
 
 # Definition
 Type: Interface<br/>Namespace: IGamePlugInBase<br/>Assembly: IGamePlugInBase.dll
