@@ -1,4 +1,4 @@
-An interface that defines the deckbuilding information for a Game's Format.
+**[IFormat](https://github.com/Eronan/Multi-TCG-Deckbuilder/blob/master/IGamePlugInBase/IFormat.cs)** is an interface that defines the deckbuilding a information for a Game's Format.
 
 # Definitions
 Type: Interface<br/>Namespace: IGamePlugInBase<br/>Assembly: IGamePlugInBase.dll
