@@ -38,7 +38,18 @@ While this Method can be left empty. It is best to initialize a Card List in thi
 Determines whether a card has reached the maximum copies it is allowed across the whole Decklist. It is only checked when a card is about to be added to the Decklist. It is not called when a card is moved between Decklists nor when saving the Decklist.
 
 ### Parameters
+`card` [[DeckBuilderCard]]
+
+The card that is being added to the Decklist for the Format.
+
+`decks` Dictionary<string, IEnumerable<[[DeckBuilderCard]]>>
+
+The current decklist before the card has been added.
 
 ### Returns
+Boolean
+
+True if the Card has reached the maximum allowable copies (won't be added). False if it can still be added.
 
 ### General Standards
+This method is used for verifying that a card has reached its maximum allowable copies. It should avoid iterating through the 'decks' parameter more than once. However, it can be done if necessary but attempt to limit it to the least iterations possible so that the user is not impacted by lag whenever they attempt to add a card to the Deck.
