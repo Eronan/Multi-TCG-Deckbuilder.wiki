@@ -33,7 +33,7 @@ Initializes the necessary variables for the Service, when the Format and DeckBui
 ### General Standards
 While this Method can be left empty. It is best to initialize a Card List in this method rather than when the Game or Format is initialized and created. This is because it can cause lag within the Deck Builder Application when multiple Plug-Ins are attempting to load their large Card Lists at the same time. As such, perform initializations of the CardList in this Method when it is only strictly necessary.
 
-## IDeckBuilderService.ValidateMaximum([[DeckBuilderCard]], Dictionary<string, IEnumerable<DeckBuilderCard>>)
+## IDeckBuilderService.ValidateMaximum([[DeckBuilderCard]], Dictionary<string, IEnumerable<[[DeckBuilderCard]]>>)
 ### Definitions
 Determines whether a card has reached the maximum copies it is allowed across the whole Decklist. It is only checked when a card is about to be added to the Decklist. It is not called when a card is moved between Decklists nor when saving the Decklist.
 
